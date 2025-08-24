@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly-express
+SpeechRecognition
+gTTS
+openpyxl
+pyarrow
+pydub
+google-generativeai
+python-dotenv
+gradio
+huggingface_hub
